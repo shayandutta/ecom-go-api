@@ -1,0 +1,27 @@
+# Local secrets — never commit
+.env
+.env.local
+*.pem
+
+# Binaries
+/bin/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test / coverage
+*.out
+*.test
+coverage.html
+coverage.out
+
+# Go workspace
+vendor/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
